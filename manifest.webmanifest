@@ -1,0 +1,10 @@
+{
+  "name": "SK Music Pro",
+  "short_name": "SK Music",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b12",
+  "theme_color": "#090b12",
+  "description": "Online and offline personal music player",
+  "icons": []
+}
